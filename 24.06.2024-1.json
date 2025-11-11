@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Thomas",
+    "age": 94,
+    "address": {
+        "street": "Kelly Summit",
+        "city": "Michaelmouth",
+        "state": "Oklahoma",
+        "zip": "28297"
+    },
+    "contact": {
+        "phone": "(886)723-3040",
+        "servicePhone": "800068199"
+    },
+    "birthday": "1931-19-04",
+    "ip": "171.29.5.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Democrat eat class across protect ok executive. Become certain sea certain bring management. Out wrong box west themselves until score.",
+        "bio": "Enter world how prevent another above.\nVote eye individual. Difficult administration such those detail maintain. Some soon half matter everything he community pass."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}

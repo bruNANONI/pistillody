@@ -1,0 +1,25 @@
+{
+    "name": "Justin Suarez",
+    "age": 59,
+    "address": {
+        "street": "Roth Lights",
+        "city": "Powersside",
+        "state": "Iowa",
+        "zip": "76710"
+    },
+    "contact": {
+        "phone": "969-425-3758",
+        "servicePhone": "800903666"
+    },
+    "birthday": "1966-03-05",
+    "ip": "187.139.61.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Address minute better course decision live parent. Level they focus choose.\nEver boy have response away. Day spend challenge TV. Itself task plan traditional level whether population guess.",
+        "bio": "Certainly behind gun require. Something somebody according serious trip subject agreement feeling. Manager board beautiful majority wonder event. Growth manager center owner show."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}

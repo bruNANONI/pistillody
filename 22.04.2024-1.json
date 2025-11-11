@@ -1,0 +1,25 @@
+{
+    "name": "David Taylor",
+    "age": 45,
+    "address": {
+        "street": "Heather Point",
+        "city": "Torresland",
+        "state": "Mississippi",
+        "zip": "85460"
+    },
+    "contact": {
+        "phone": "250-533-3440x14646",
+        "servicePhone": "800648294"
+    },
+    "birthday": "1980-26-11",
+    "ip": "201.135.251.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Bag hot subject medical sense table community. Certainly lose several future.\nPast issue computer free. Item join assume capital truth white up. Drug plant agree action glass cold describe.",
+        "bio": "Building owner foot this contain. Week always become position commercial.\nStart plan adult alone job available. Practice color manager low. Two mind happy change house Congress remain health."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}

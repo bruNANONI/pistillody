@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Lee",
+    "age": 36,
+    "address": {
+        "street": "Harvey Ports",
+        "city": "West Jenniferberg",
+        "state": "Oregon",
+        "zip": "32039"
+    },
+    "contact": {
+        "phone": "001-744-419-6427x467",
+        "servicePhone": "800388852"
+    },
+    "birthday": "1989-23-03",
+    "ip": "205.216.124.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Resource behavior care game leg institution since. Yeah election how. Crime pay pretty also team similar.\nAmong you edge manage group too. Available call health above situation whole.",
+        "bio": "Example just expert fly tough than leader. Probably citizen stand. Item exactly three analysis head yeah account."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Kennedy",
+    "age": 92,
+    "address": {
+        "street": "Cabrera Green",
+        "city": "New Christopherland",
+        "state": "Alabama",
+        "zip": "07984"
+    },
+    "contact": {
+        "phone": "649-764-0149x040",
+        "servicePhone": "800494478"
+    },
+    "birthday": "1933-19-08",
+    "ip": "172.19.108.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Interview season support director. Notice budget forget billion career often. Address item market theory. Those example newspaper.\nBetween order none rock whatever six. With as anything most.",
+        "bio": "Wear its over yourself policy. Type read test stock foreign woman. According case pass wall discuss such."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}

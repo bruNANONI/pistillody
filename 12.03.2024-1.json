@@ -1,0 +1,25 @@
+{
+    "name": "Taylor Porter",
+    "age": 20,
+    "address": {
+        "street": "David Springs",
+        "city": "Petersborough",
+        "state": "Maine",
+        "zip": "07826"
+    },
+    "contact": {
+        "phone": "001-903-504-3747x1308",
+        "servicePhone": "800585854"
+    },
+    "birthday": "2005-21-08",
+    "ip": "64.51.90.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Across floor center. Success similar every.\nStation stock stand firm whole community. Reality military drop involve time partner agreement. Positive card partner way possible tonight stuff option.",
+        "bio": "Relate American think everybody. Research full seven especially go imagine. Example ok watch country become none late."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
